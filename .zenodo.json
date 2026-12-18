@@ -1,0 +1,14 @@
+{
+  "title": "Rule-verified counterfactual recourse: code, configuration and per-query results",
+  "upload_type": "software",
+  "description": "<p>Code, configuration and per-query results for rule-verified counterfactual recourse: recommendations that both a predictive model and an institution's rules accept, with exact verification and certified abstention. Restricted datasets are not redistributed; see the README for how to obtain them.</p>",
+  "creators": [
+    {"name": "Ako-Nai, Frederick", "affiliation": "University of Oviedo", "orcid": "0009-0003-7111-7767"},
+    {"name": "de la Cal Marín, Enrique A.", "affiliation": "University of Oviedo"},
+    {"name": "Tan, Qing", "affiliation": "Athabasca University"},
+    {"name": "Soler Costa, Rebeca", "affiliation": "University of Zaragoza"}
+  ],
+  "license": "MIT",
+  "keywords": ["counterfactual explanations", "algorithmic recourse", "mixed-integer programming", "institutional rules", "certified abstention", "learning analytics"],
+  "notes": "Please cite this record. A citation for the associated article will be added on publication."
+}
