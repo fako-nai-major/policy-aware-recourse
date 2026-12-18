@@ -1,8 +1,6 @@
-# Policy-aware counterfactual recourse with verified acceptance
+# Rule-verified counterfactual recourse
 
-Code, configuration and per-query results for the paper
-
-> Ako-Nai, F., de la Cal Marin, E., Tan, Q., & Soler Costa, R. *Policy-aware counterfactual recourse with verified acceptance for educational early warning.* Submitted to *Knowledge-Based Systems*.
+Code, configuration and per-query results for policy-aware counterfactual recourse in educational early warning (version 1 of this repository, archived at https://doi.org/10.5281/zenodo.23191916). A citation for the associated article will be added on publication.
 
 The framework generates counterfactual candidates with DiCE. It selects one with an objective that includes an explicit institutional-policy penalty and completes pending assessments within configured bounds. It returns the recommendation only if a final gate confirms four things:
 
@@ -97,7 +95,7 @@ All variants then go through the same acceptance gate.
 
 ## Citation
 
-See `CITATION.cff`. Please cite the paper if you use this code.
+See `CITATION.cff`. If you use this code, please cite it with the concept DOI https://doi.org/10.5281/zenodo.23191915, which always points to the latest version.
 
 ## Licence
 
